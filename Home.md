@@ -68,3 +68,9 @@ THAT^ worked (using the "a" tag with the "href" attribute).
 # --Table of Contents (TOC)
 (note to self: need space between hash symbol and anything else, otherwise heading does not kick in)
 1. [Heading 1](#Heading-1)
+
+(Image as) link test:
+
+<a href="https://www.youtube.com/watch?v=zQf2TiwBFHo">
+ <img src="yt_logo_tiny.png">
+</a>
