@@ -37,12 +37,12 @@ test 1|test 2|test 3|
 Notes to self:
 -> this editor does not understand 'enter' as a line break unlike with the headings above... interesting.
 <br>
--> buut using the &lt and &gt
--> ctrl+k does not work, just paste the link over text.
+-> buut using the "br" tag does the trick though;
+-> ctrl+k does not work, just paste the link over text;
 <br>
--> on that note, do not combine ^this with HTML (does not work)
+-> on that note, do not combine ^this with HTML (does not work);
 <br>
--> make tables great (again) with html.
+-> conclusion: make tables great (again) with html
 <br>
 <br>
 Retrying table with hyperlink, pure HTML approach:
