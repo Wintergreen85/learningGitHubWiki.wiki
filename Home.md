@@ -64,3 +64,6 @@ Retrying table with hyperlink, pure HTML approach:
 </table>
 
 THAT^ worked (using the "a" tag with the "href" attribute).
+
+#--Table of Contents (TOC)
+1. [Heading 1](#Heading-1)
