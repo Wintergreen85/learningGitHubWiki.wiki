@@ -56,3 +56,5 @@ Retrying table with hyperlink, pure HTML approach:
     <td>test 3</td>
   </tr>
 </table>
+
+THAT^ worked (using the "a" tag with the "href" attribute).
