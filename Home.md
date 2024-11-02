@@ -35,6 +35,7 @@ test 1|test 2|test 3|
 </table>
 
 Notes to self:
+-> this editor does not understand the first 'enter' as a line break... interesting.
 -> ctrl+k does not work, just paste the link over text.
 -> on that note, do not combine ^this with HTML (does not work)
 -> make tables great (again) with html.
