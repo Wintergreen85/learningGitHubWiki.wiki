@@ -20,7 +20,30 @@ test 1|test 2|test 3|
 
 <table>
   <tr>
-    <td colspan="3">This is a table</td>
+    <td colspan="3" style="text-align: center; vertical-align: middle;">This is a table (on [centering](https://stackoverflow.com/questions/8986260/how-to-center-the-contents-of-an-html-table) text)</td>
+  </tr>
+  <tr>
+    <td>column 1</td>
+    <td>column 2</td>
+    <td>column 3</td>
+  </tr>
+  <tr>
+    <td>test 1</td>
+    <td>test 2</td>
+    <td>test 3</td>
+  </tr>
+</table>
+
+Notes to self:
+-> ctrl+k does not work, just paste the link over text.
+-> on that note, do not combine ^this with HTML (does not work)
+-> make tables great (again) with html.
+
+Retrying table with hyperlink, pure HTML approach:
+
+<table>
+  <tr>
+    <td colspan="3" style="text-align: center; vertical-align: middle;">This is a table on <a href="https://stackoverflow.com/questions/8986260/how-to-center-the-contents-of-an-html-table">centering</a> text</td>
   </tr>
   <tr>
     <td>column 1</td>
