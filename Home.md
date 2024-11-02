@@ -65,5 +65,6 @@ Retrying table with hyperlink, pure HTML approach:
 
 THAT^ worked (using the "a" tag with the "href" attribute).
 
-#--Table of Contents (TOC)
+# --Table of Contents (TOC)
+(note to self: need space between hash symbol and anything else, otherwise heading does not kick in)
 1. [Heading 1](#Heading-1)
