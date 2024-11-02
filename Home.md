@@ -72,5 +72,5 @@ THAT^ worked (using the "a" tag with the "href" attribute).
 (Image as) link test:
 
 <a href="https://www.youtube.com/watch?v=zQf2TiwBFHo">
- <img src="/yt_logo_tiny.png">
+ <img src="https://github.com/Wintergreen85/learningGitHubWiki/blob/main/yt_logo_tiny.png">
 </a>
